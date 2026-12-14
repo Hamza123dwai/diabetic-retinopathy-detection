@@ -1,0 +1,7 @@
+tensorflow
+opencv-python-headless
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
